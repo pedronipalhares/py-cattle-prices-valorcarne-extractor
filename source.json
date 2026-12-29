@@ -1,0 +1,22 @@
+{
+  "name": "Paraguay · Cattle prices valorcarne",
+  "hosts": [
+    "www.valorcarne.com.ar"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "py_cattle_prices_valorcarne",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "PY_CATTLE_PRICES_VALORCARNE.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
